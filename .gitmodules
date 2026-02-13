@@ -1,0 +1,6 @@
+[submodule "sadx-mod-loader"]
+	path = sadx-mod-loader
+	url = https://github.com/X-Hax/sadx-mod-loader
+[submodule "imgui"]
+	path = imgui
+	url = https://github.com/ocornut/imgui.git
